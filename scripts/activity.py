@@ -33,7 +33,8 @@ def fetch():
         (c["repository"]["name"], c["commit"]["message"].splitlines()[0],
          c["commit"]["author"]["date"][:10])
         for c in found if c["repository"]["name"] != USER
-    ][:5]
+    ]
+    commits = list(dict.fromkeys(commits))[:5]
     return calendar, commits
 
 
