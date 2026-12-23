@@ -1,7 +1,5 @@
 <img src="assets/banner.svg" alt="Ethan De Zilva, SOC and GRC in training" width="100%">
 
-<img src="assets/h-profile.svg" alt="Profile" width="100%">
-
 I study cybersecurity in Colombo and I like proving things work instead of just saying they do.
 
 ```yaml
@@ -34,12 +32,6 @@ level: hire
 
 <p align="center"><a href="https://github.com/ethandezilva882-svg/active---directory---notes"><img src="assets/lab-ad.svg" alt="Active Directory basics" width="32%"></a> <a href="https://github.com/ethandezilva882-svg/IT-Help-Desk-Lab-Spiceworks"><img src="assets/lab-desk.svg" alt="Help desk ticketing" width="32%"></a> <img src="assets/lab-net.svg" alt="CCNA labs" width="32%"></p>
 
-<img src="assets/h-stack.svg" alt="Toolkit" width="100%">
-
-<img src="assets/stack.svg" alt="Python, Sigma, GitHub Actions, FastAPI, PostgreSQL, Packet Tracer" width="100%">
-
-<img src="assets/h-contact.svg" alt="Contact" width="100%">
+<img src="assets/activity.svg" alt="Contribution graph and latest commits" width="100%">
 
 <p align="center"><a href="https://www.linkedin.com/in/ethan-de-zilva-b13"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="180"></a> <a href="mailto:ethan.dezilva@outlook.com"><img src="assets/btn-email.svg" alt="Email" width="180"></a></p>
-
-<img src="assets/footer.svg" alt="End of transmission" width="100%">
