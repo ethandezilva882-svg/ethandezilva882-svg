@@ -11,8 +11,8 @@ logsource:
 detection:
     selection:
         Studying:
-            - HND in Cybersecurity and Networks (ICBT Campus)
-            - BSc Computer Science and AI (Cardiff Metropolitan)
+            - HND in Cybersecurity and Networks (Cardiff Metropolitan, at ICBT Campus)
+            - BSc Computer Science and AI (Cardiff Metropolitan, at ICBT Campus)
         Projects:
             - Sigma Detection-as-Code
             - Ceylon Cost of Living Engine (in development)
