@@ -13,12 +13,15 @@ detection:
         Studying:
             - HND in Cybersecurity and Networks (ICBT Campus)
             - BSc Computer Science and AI (Cardiff Metropolitan)
-        Working_On:
-            - CCNA 200-301
-            - ISC2 CC (candidate)
+        Projects:
+            - Sigma Detection-as-Code
+            - Ceylon Cost of Living Engine (in development)
+            - IT Help Desk lab (Spiceworks)
+            - Active Directory notes (TryHackMe)
+            - Weather app
     condition: selection
 falsepositives:
-    - Claims to be an expert
+    - None known
 level: hire
 ```
 
@@ -30,7 +33,7 @@ level: hire
 
 <img src="assets/h-labs.svg" alt="Labs" width="100%">
 
-<p align="center"><a href="https://github.com/ethandezilva882-svg/active---directory---notes"><img src="assets/lab-ad.svg" alt="Active Directory basics" width="32%"></a> <a href="https://github.com/ethandezilva882-svg/IT-Help-Desk-Lab-Spiceworks"><img src="assets/lab-desk.svg" alt="Help desk ticketing" width="32%"></a> <img src="assets/lab-net.svg" alt="CCNA labs" width="32%"></p>
+<p align="center"><a href="https://github.com/ethandezilva882-svg/active---directory---notes"><img src="assets/lab-ad.svg" alt="Active Directory basics" width="49%"></a> <a href="https://github.com/ethandezilva882-svg/IT-Help-Desk-Lab-Spiceworks"><img src="assets/lab-desk.svg" alt="Help desk ticketing" width="49%"></a></p>
 
 <img src="assets/activity.svg" alt="Contribution graph and latest commits" width="100%">
 
