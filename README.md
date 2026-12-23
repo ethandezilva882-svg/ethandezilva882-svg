@@ -18,7 +18,6 @@ detection:
             - Ceylon Cost of Living Engine (in development)
             - IT Help Desk lab (Spiceworks)
             - Active Directory notes (TryHackMe)
-            - Weather app
     condition: selection
 falsepositives:
     - None known
